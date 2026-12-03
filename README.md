@@ -1,5 +1,9 @@
 # Dans Mon Eau
 
+> [!NOTE]
+> **Ce dépôt contient la v1 du site**, lancée en octobre 2025. La v2 est sortie en décembre 2026 :
+> ce dépôt est archivé et n'est plus mis à jour.
+
 **Un outil inédit pour connaître les polluants chimiques présents dans votre eau du robinet**
 
 **🔗 Accéder au site : [dansmoneau.fr](https://dansmoneau.fr)**
@@ -51,7 +55,10 @@ Dans Mon Eau est le fruit d'une collaboration entre :
 
 Le projet a été réalisé lors de la **saison 13 de Data For Good**, de janvier à avril 2025, avec un lancement public du site en octobre 2025.
 
-**43 bénévoles** ont contribué au projet : data engineers, data analysts, développeurs web, designers et communicants. Après 9 mois de développement, le site est aujourd'hui opérationnel et se met à jour automatiquement chaque mois.
+**43 bénévoles** ont contribué au projet : data engineers, data analysts, développeurs web, designers et communicants.
+
+Ce dépôt correspond à la v1 du site. En décembre 2026, une v2 a pris le relais ; ce dépôt n'est
+plus maintenu.
 
 ## Remerciements
 
@@ -63,4 +70,4 @@ Merci également à Générations Futures pour leur confiance et leur expertise 
 
 ## Pour les développeurs
 
-Si vous souhaitez contribuer au projet ou le faire tourner en local, consultez la [documentation technique](TECHNICAL.md).
+Pour faire tourner cette v1 en local, consultez la [documentation technique](TECHNICAL.md).
